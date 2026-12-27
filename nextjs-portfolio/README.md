@@ -10,7 +10,7 @@ Install Node.js 20 or later, then run `npm install` and `npm run dev`. Open http
 
 For GitHub Pages, set `NEXT_PUBLIC_BASE_PATH=/PortfolioWebDev` and `NEXT_PUBLIC_SITE_URL=https://paravindkumarvishwakarma.github.io/PortfolioWebDev` when building. Publish the contents of `out/` at the repository root and retain a `.nojekyll` file. For Vercel, set the project root to `nextjs-portfolio`, leave `NEXT_PUBLIC_BASE_PATH` empty, and set `NEXT_PUBLIC_SITE_URL` to the final HTTPS URL. Test the contact form on the deployed domain.
 
-The contact form posts to FormSubmit, as in the previous site. FormSubmit may require email activation and redirects to its own confirmation page. Test delivery before relying on it. The honeypot is a basic spam deterrent, not a guarantee. No messages are sent by the portfolio server.
+The contact form sends submissions directly to Web3Forms. The form access key in `components/Portfolio.tsx` is intentionally public and identifies the destination form. Web3Forms processes the submitted details and delivers them by email. The honeypot is a basic spam deterrent, not a guarantee. Test delivery after deploying.
 
 ## Content to verify
 
