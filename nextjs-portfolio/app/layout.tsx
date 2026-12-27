@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(url),
   title: 'Paravind Kumar Vishwakarma | AI & Python',
   description: 'Portfolio of Paravind Kumar Vishwakarma, an aspiring AI engineer and Python developer based in Mumbai.',
-  openGraph: { title: 'Paravind Kumar Vishwakarma | AI & Python', description: 'Building intelligent systems. Solving real-world problems.', type: 'website', images: ['/portrait.png'] },
+  openGraph: { title: 'Paravind Kumar Vishwakarma | AI & Python', description: 'Building intelligent systems. Solving real-world problems.', type: 'website', images: [`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/portrait.png`] },
   twitter: { card: 'summary_large_image' },
 };
 export default function Layout({ children }: Readonly<{ children: React.ReactNode }>) {
